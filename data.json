@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "lastUpdated": "2026-11-27T00:08:56.349768+00:00",
+  "lastUpdated": "2026-11-29T04:10:03.686702+00:00",
   "teams": {
     "drew": {
       "wins": 1,
@@ -1085,7 +1085,7 @@
       "season": 2026,
       "week": 12,
       "teamId": "mark",
-      "score": 0.0,
+      "score": 25.6,
       "oppId": null,
       "oppScore": 103.9,
       "isPlayoff": false
@@ -1096,14 +1096,14 @@
       "teamId": "big",
       "score": 0.0,
       "oppId": "drew",
-      "oppScore": 12.6,
+      "oppScore": 45.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 12,
       "teamId": "drew",
-      "score": 12.6,
+      "score": 45.3,
       "oppId": "big",
       "oppScore": 0.0,
       "isPlayoff": false
@@ -1112,43 +1112,43 @@
       "season": 2026,
       "week": 12,
       "teamId": "deamer",
-      "score": -1.1,
+      "score": 21.3,
       "oppId": "joey",
-      "oppScore": 21.3,
+      "oppScore": 41.1,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 12,
       "teamId": "joey",
-      "score": 21.3,
+      "score": 41.1,
       "oppId": "deamer",
-      "oppScore": -1.1,
+      "oppScore": 21.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 12,
       "teamId": "roldi",
-      "score": 29.3,
+      "score": 82.3,
       "oppId": null,
-      "oppScore": 15.9,
+      "oppScore": 37.9,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 12,
       "teamId": "steve",
-      "score": 0.0,
+      "score": 13.3,
       "oppId": null,
-      "oppScore": 52.1,
+      "oppScore": 96.2,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 13,
       "teamId": "mark",
-      "score": 0.0,
+      "score": 25.6,
       "oppId": null,
       "oppScore": 103.9,
       "isPlayoff": false
@@ -1159,14 +1159,14 @@
       "teamId": "big",
       "score": 0.0,
       "oppId": "drew",
-      "oppScore": 12.6,
+      "oppScore": 45.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 13,
       "teamId": "drew",
-      "score": 12.6,
+      "score": 45.3,
       "oppId": "big",
       "oppScore": 0.0,
       "isPlayoff": false
@@ -1175,43 +1175,43 @@
       "season": 2026,
       "week": 13,
       "teamId": "deamer",
-      "score": -1.1,
+      "score": 21.3,
       "oppId": "joey",
-      "oppScore": 21.3,
+      "oppScore": 41.1,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 13,
       "teamId": "joey",
-      "score": 21.3,
+      "score": 41.1,
       "oppId": "deamer",
-      "oppScore": -1.1,
+      "oppScore": 21.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 13,
       "teamId": "roldi",
-      "score": 29.3,
+      "score": 82.3,
       "oppId": null,
-      "oppScore": 15.9,
+      "oppScore": 37.9,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 13,
       "teamId": "steve",
-      "score": 0.0,
+      "score": 13.3,
       "oppId": null,
-      "oppScore": 52.1,
+      "oppScore": 96.2,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 14,
       "teamId": "mark",
-      "score": 0.0,
+      "score": 25.6,
       "oppId": null,
       "oppScore": 103.9,
       "isPlayoff": false
@@ -1222,14 +1222,14 @@
       "teamId": "big",
       "score": 0.0,
       "oppId": "drew",
-      "oppScore": 12.6,
+      "oppScore": 45.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 14,
       "teamId": "drew",
-      "score": 12.6,
+      "score": 45.3,
       "oppId": "big",
       "oppScore": 0.0,
       "isPlayoff": false
@@ -1238,43 +1238,43 @@
       "season": 2026,
       "week": 14,
       "teamId": "deamer",
-      "score": -1.1,
+      "score": 21.3,
       "oppId": "joey",
-      "oppScore": 21.3,
+      "oppScore": 41.1,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 14,
       "teamId": "joey",
-      "score": 21.3,
+      "score": 41.1,
       "oppId": "deamer",
-      "oppScore": -1.1,
+      "oppScore": 21.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 14,
       "teamId": "roldi",
-      "score": 29.3,
+      "score": 82.3,
       "oppId": null,
-      "oppScore": 15.9,
+      "oppScore": 37.9,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 14,
       "teamId": "steve",
-      "score": 0.0,
+      "score": 13.3,
       "oppId": null,
-      "oppScore": 52.1,
+      "oppScore": 96.2,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 15,
       "teamId": "mark",
-      "score": 0.0,
+      "score": 25.6,
       "oppId": null,
       "oppScore": 103.9,
       "isPlayoff": false
@@ -1285,14 +1285,14 @@
       "teamId": "big",
       "score": 0.0,
       "oppId": "drew",
-      "oppScore": 12.6,
+      "oppScore": 45.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 15,
       "teamId": "drew",
-      "score": 12.6,
+      "score": 45.3,
       "oppId": "big",
       "oppScore": 0.0,
       "isPlayoff": false
@@ -1301,43 +1301,43 @@
       "season": 2026,
       "week": 15,
       "teamId": "deamer",
-      "score": -1.1,
+      "score": 21.3,
       "oppId": "joey",
-      "oppScore": 21.3,
+      "oppScore": 41.1,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 15,
       "teamId": "joey",
-      "score": 21.3,
+      "score": 41.1,
       "oppId": "deamer",
-      "oppScore": -1.1,
+      "oppScore": 21.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 15,
       "teamId": "roldi",
-      "score": 29.3,
+      "score": 82.3,
       "oppId": null,
-      "oppScore": 15.9,
+      "oppScore": 37.9,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 15,
       "teamId": "steve",
-      "score": 0.0,
+      "score": 13.3,
       "oppId": null,
-      "oppScore": 52.1,
+      "oppScore": 96.2,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 16,
       "teamId": "mark",
-      "score": 0.0,
+      "score": 25.6,
       "oppId": null,
       "oppScore": 103.9,
       "isPlayoff": false
@@ -1348,14 +1348,14 @@
       "teamId": "big",
       "score": 0.0,
       "oppId": "drew",
-      "oppScore": 12.6,
+      "oppScore": 45.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 16,
       "teamId": "drew",
-      "score": 12.6,
+      "score": 45.3,
       "oppId": "big",
       "oppScore": 0.0,
       "isPlayoff": false
@@ -1364,43 +1364,43 @@
       "season": 2026,
       "week": 16,
       "teamId": "deamer",
-      "score": -1.1,
+      "score": 21.3,
       "oppId": "joey",
-      "oppScore": 21.3,
+      "oppScore": 41.1,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 16,
       "teamId": "joey",
-      "score": 21.3,
+      "score": 41.1,
       "oppId": "deamer",
-      "oppScore": -1.1,
+      "oppScore": 21.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 16,
       "teamId": "roldi",
-      "score": 29.3,
+      "score": 82.3,
       "oppId": null,
-      "oppScore": 15.9,
+      "oppScore": 37.9,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 16,
       "teamId": "steve",
-      "score": 0.0,
+      "score": 13.3,
       "oppId": null,
-      "oppScore": 52.1,
+      "oppScore": 96.2,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 17,
       "teamId": "mark",
-      "score": 0.0,
+      "score": 25.6,
       "oppId": null,
       "oppScore": 103.9,
       "isPlayoff": false
@@ -1411,14 +1411,14 @@
       "teamId": "big",
       "score": 0.0,
       "oppId": "drew",
-      "oppScore": 12.6,
+      "oppScore": 45.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 17,
       "teamId": "drew",
-      "score": 12.6,
+      "score": 45.3,
       "oppId": "big",
       "oppScore": 0.0,
       "isPlayoff": false
@@ -1427,43 +1427,43 @@
       "season": 2026,
       "week": 17,
       "teamId": "deamer",
-      "score": -1.1,
+      "score": 21.3,
       "oppId": "joey",
-      "oppScore": 21.3,
+      "oppScore": 41.1,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 17,
       "teamId": "joey",
-      "score": 21.3,
+      "score": 41.1,
       "oppId": "deamer",
-      "oppScore": -1.1,
+      "oppScore": 21.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 17,
       "teamId": "roldi",
-      "score": 29.3,
+      "score": 82.3,
       "oppId": null,
-      "oppScore": 15.9,
+      "oppScore": 37.9,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 17,
       "teamId": "steve",
-      "score": 0.0,
+      "score": 13.3,
       "oppId": null,
-      "oppScore": 52.1,
+      "oppScore": 96.2,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 18,
       "teamId": "mark",
-      "score": 0.0,
+      "score": 25.6,
       "oppId": null,
       "oppScore": 103.9,
       "isPlayoff": false
@@ -1474,14 +1474,14 @@
       "teamId": "big",
       "score": 0.0,
       "oppId": "drew",
-      "oppScore": 12.6,
+      "oppScore": 45.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 18,
       "teamId": "drew",
-      "score": 12.6,
+      "score": 45.3,
       "oppId": "big",
       "oppScore": 0.0,
       "isPlayoff": false
@@ -1490,36 +1490,36 @@
       "season": 2026,
       "week": 18,
       "teamId": "deamer",
-      "score": -1.1,
+      "score": 21.3,
       "oppId": "joey",
-      "oppScore": 21.3,
+      "oppScore": 41.1,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 18,
       "teamId": "joey",
-      "score": 21.3,
+      "score": 41.1,
       "oppId": "deamer",
-      "oppScore": -1.1,
+      "oppScore": 21.3,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 18,
       "teamId": "roldi",
-      "score": 29.3,
+      "score": 82.3,
       "oppId": null,
-      "oppScore": 15.9,
+      "oppScore": 37.9,
       "isPlayoff": false
     },
     {
       "season": 2026,
       "week": 18,
       "teamId": "steve",
-      "score": 0.0,
+      "score": 13.3,
       "oppId": null,
-      "oppScore": 52.1,
+      "oppScore": 96.2,
       "isPlayoff": false
     },
     {
