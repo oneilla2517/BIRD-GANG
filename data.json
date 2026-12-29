@@ -1,6 +1,6 @@
 {
   "season": 2026,
-  "lastUpdated": "2026-12-28T20:26:13.534046+00:00",
+  "lastUpdated": "2026-12-29T04:03:30.153573+00:00",
   "teams": {
     "drew": {
       "wins": 3,
@@ -1339,14 +1339,14 @@
       "teamId": "roldi",
       "score": 101.5,
       "oppId": "joey",
-      "oppScore": 126.3,
+      "oppScore": 131.8,
       "isPlayoff": true
     },
     {
       "season": 2026,
       "week": 16,
       "teamId": "joey",
-      "score": 126.3,
+      "score": 131.8,
       "oppId": "roldi",
       "oppScore": 101.5,
       "isPlayoff": true
@@ -1357,14 +1357,14 @@
       "teamId": "deamer",
       "score": 117.0,
       "oppId": null,
-      "oppScore": 68.5,
+      "oppScore": 91.1,
       "isPlayoff": true
     },
     {
       "season": 2026,
       "week": 16,
       "teamId": "big",
-      "score": 115.7,
+      "score": 131.9,
       "oppId": "mark",
       "oppScore": 110.0,
       "isPlayoff": true
@@ -1375,7 +1375,7 @@
       "teamId": "mark",
       "score": 110.0,
       "oppId": "big",
-      "oppScore": 115.7,
+      "oppScore": 131.9,
       "isPlayoff": true
     },
     {
@@ -1393,7 +1393,7 @@
       "teamId": "drew",
       "score": 72.9,
       "oppId": null,
-      "oppScore": 107.0,
+      "oppScore": 118.0,
       "isPlayoff": true
     },
     {
@@ -1402,14 +1402,14 @@
       "teamId": "roldi",
       "score": 101.5,
       "oppId": "joey",
-      "oppScore": 126.3,
+      "oppScore": 131.8,
       "isPlayoff": true
     },
     {
       "season": 2026,
       "week": 17,
       "teamId": "joey",
-      "score": 126.3,
+      "score": 131.8,
       "oppId": "roldi",
       "oppScore": 101.5,
       "isPlayoff": true
@@ -1420,14 +1420,14 @@
       "teamId": "deamer",
       "score": 117.0,
       "oppId": null,
-      "oppScore": 68.5,
+      "oppScore": 91.1,
       "isPlayoff": true
     },
     {
       "season": 2026,
       "week": 17,
       "teamId": "big",
-      "score": 115.7,
+      "score": 131.9,
       "oppId": "mark",
       "oppScore": 110.0,
       "isPlayoff": true
@@ -1438,7 +1438,7 @@
       "teamId": "mark",
       "score": 110.0,
       "oppId": "big",
-      "oppScore": 115.7,
+      "oppScore": 131.9,
       "isPlayoff": true
     },
     {
@@ -1456,7 +1456,7 @@
       "teamId": "drew",
       "score": 72.9,
       "oppId": null,
-      "oppScore": 107.0,
+      "oppScore": 118.0,
       "isPlayoff": true
     },
     {
@@ -1465,14 +1465,14 @@
       "teamId": "roldi",
       "score": 101.5,
       "oppId": "joey",
-      "oppScore": 126.3,
+      "oppScore": 131.8,
       "isPlayoff": true
     },
     {
       "season": 2026,
       "week": 18,
       "teamId": "joey",
-      "score": 126.3,
+      "score": 131.8,
       "oppId": "roldi",
       "oppScore": 101.5,
       "isPlayoff": true
@@ -1483,14 +1483,14 @@
       "teamId": "deamer",
       "score": 117.0,
       "oppId": null,
-      "oppScore": 68.5,
+      "oppScore": 91.1,
       "isPlayoff": true
     },
     {
       "season": 2026,
       "week": 18,
       "teamId": "big",
-      "score": 115.7,
+      "score": 131.9,
       "oppId": "mark",
       "oppScore": 110.0,
       "isPlayoff": true
@@ -1501,7 +1501,7 @@
       "teamId": "mark",
       "score": 110.0,
       "oppId": "big",
-      "oppScore": 115.7,
+      "oppScore": 131.9,
       "isPlayoff": true
     },
     {
@@ -1519,7 +1519,7 @@
       "teamId": "drew",
       "score": 72.9,
       "oppId": null,
-      "oppScore": 107.0,
+      "oppScore": 118.0,
       "isPlayoff": true
     },
     {
@@ -7869,12 +7869,12 @@
             "teamId": "roldi",
             "score": 101.5,
             "oppId": "joey",
-            "oppScore": 126.3,
+            "oppScore": 131.8,
             "winnerId": "joey"
           },
           {
             "teamId": "big",
-            "score": 115.7,
+            "score": 131.9,
             "oppId": "mark",
             "oppScore": 110.0,
             "winnerId": "big"
@@ -7888,12 +7888,12 @@
             "teamId": "roldi",
             "score": 101.5,
             "oppId": "joey",
-            "oppScore": 126.3,
+            "oppScore": 131.8,
             "winnerId": "joey"
           },
           {
             "teamId": "big",
-            "score": 115.7,
+            "score": 131.9,
             "oppId": "mark",
             "oppScore": 110.0,
             "winnerId": "big"
@@ -7907,12 +7907,12 @@
             "teamId": "roldi",
             "score": 101.5,
             "oppId": "joey",
-            "oppScore": 126.3,
+            "oppScore": 131.8,
             "winnerId": "joey"
           },
           {
             "teamId": "big",
-            "score": 115.7,
+            "score": 131.9,
             "oppId": "mark",
             "oppScore": 110.0,
             "winnerId": "big"
